@@ -1,0 +1,31 @@
+# Build output
+target/
+bin/
+
+# IDE files
+.idea/
+.settings/
+*.iml
+.classpath
+.project
+.vscode/
+
+# Git
+.git/
+.gitignore
+.gitattributes
+
+# Documentation
+README.md
+HELP.md
+
+# Docker
+Dockerfile
+.dockerignore
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Local config (sensitive)
+src/main/resources/application-local.properties
